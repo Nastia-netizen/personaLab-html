@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile - PersonaLab</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="images/favicon.svg" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="header_wrapper">
+            <nav class="header_nav">
+                <img src="images/header.svg" alt="Logo">
+                <ul class="header_list">
+                    <li class="header_list-item">
+                        <a class="header_list-link" href="index.html">Home</a>
+                    </li>
+                    <li class="header_list-item">
+                        <a class="header_list-link" href="studio.html">Studio</a>
+                    </li>
+                    <li class="header_list-item">
+                        <a class="header_list-link" href="profile.html">Profile</a>
+                    </li>
+                    <li class="header_list-item">
+                        <a class="header_list-link" href="about.html">About</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>  
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="breadcrumbs">
+                <a href="index.html">Home</a> / <span>Profile</span>
+            </div>
+            
+            <div class="page-title">
+                <img src="images/profile-icon.svg" alt="" width="30">
+                <h2>Особистий кабінет</h2>
+            </div>
+            
+            <p class="page-description">Увійдіть або створіть акаунт, щоб зберігати своїх персонажів.</p>
+        </section>
+        
+        <hr>
+
+        <section class="auth-forms">
+            <div class="forms-container">
+                
+                <div class="form-box login-box">
+                    <h3>Вже є акаунт? Увійдіть</h3>
+                    <form action="#" method="POST">
+                        <div class="form-group">
+                            <label for="login-email">Електронна пошта:</label><br>
+                            <input type="email" id="login-email" name="email" required>
+                        </div>
+                        <br>
+                        <div class="form-group">
+                            <label for="login-password">Пароль:</label><br>
+                            <input type="password" id="login-password" name="password" required>
+                        </div>
+                        <br>
+                        <button type="submit" class="btn-primary">Увійти</button>
+                    </form>
+                </div>
+
+                <br><hr><br>
+
+                <div class="form-box register-box">
+                    <h3>Новий користувач? Зареєструйтеся</h3>
+                    <form action="#" method="POST">
+                        <div class="form-group">
+                            <label for="reg-name">Ваше ім'я:</label><br>
+                            <input type="text" id="reg-name" name="name" required>
+                        </div>
+                        <br>
+                        <div class="form-group">
+                            <label for="reg-email">Електронна пошта:</label><br>
+                            <input type="email" id="reg-email" name="email" required>
+                        </div>
+                        <br>
+                        <div class="form-group">
+                            <label for="reg-password">Придумайте пароль:</label><br>
+                            <input type="password" id="reg-password" name="password" required>
+                        </div>
+                        <br>
+                        <button type="submit" class="btn-secondary">Створити акаунт</button>
+                    </form>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer_wrapper">
+            <p>© 2026 PersonaLab. Усі права захищено.</p>
+        </div>
+    </footer>
+</body>
+</html>

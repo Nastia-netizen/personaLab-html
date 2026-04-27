@@ -1,0 +1,50 @@
+:root {
+/* --anyname: #colorcode; */
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.body {
+    font-family: "Merriweather", serif;
+}
+
+.header {
+    padding-block: 30px;
+}
+
+.header_wrapper {
+    max-width: 1069px;
+    margin-inline: auto;
+}
+
+.header_nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header_list {
+    display: flex;
+    gap: 49px;
+}
+
+ul{
+    list-style: none;
+}
+
+.header_list-link {
+    font-weight: 600;
+    font-size: 15px;
+    letter-spacing: -0.47px;
+    color:gray;
+}
+
+a{
+    text-decoration: none;
+}
+
+/* .header_button {тут можна записати параметри батона, товщину і тп} */
